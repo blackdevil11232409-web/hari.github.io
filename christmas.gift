@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merry Christmas My Love</title>
+<style>
+body{margin:0;min-height:100vh;background:linear-gradient(#0b1d3a,#3a0d2e);color:#fff;
+font-family:Georgia,serif;text-align:center;overflow-x:hidden}
+.wrap{position:relative;z-index:2;padding:30px 20px}
+h1{font-size:2.2em;color:#ffd6e0}
+#letter{max-width:520px;margin:20px auto;font-size:1.2em;line-height:1.7;min-height:180px;
+background:rgba(255,255,255,.08);padding:20px;border-radius:14px;white-space:pre-wrap;text-align:left}
+button{background:#e63950;color:#fff;border:0;padding:14px 26px;border-radius:30px;
+font-size:1.1em;cursor:pointer;margin:10px}
+#count{font-size:1.4em;color:#ffe08a;margin:15px}
+#surprise{display:none;font-size:1.5em;color:#ffd6e0;margin-top:20px}
+.flake{position:fixed;top:-20px;color:#fff;animation:fall linear infinite;z-index:1}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style></head><body>
+<div class="wrap">
+<h1>🎄 Merry Christmas, <span id="n">My Love</span> 🎄</h1>
+<div id="count"></div>
+<div id="letter"></div>
+<button onclick="reveal()">Open your surprise 🎁</button>
+<div id="surprise"></div>
+<audio id="m" loop></audio>
+</div>
+<script>
+// CHANGE these values
+const herName="Aneneves";
+const yourName="Hari";
+const letter=`My darling ${Aneneves😘} ❤️,
+
+Merry Christmas, my love! 🎄 Even with all the miles between us, my heart is right there next to you today.
+
+Babe, I know your pig was annoying you more 😁 If she does something, give her a little smack on the head 😁 I'm ready to go to jail for you! And Milly is just a little kid, but if she also bothers you, send her flying out the door 😁😁👅
+
+And my darling, this is for you: I love you just as you are 🤤🤤🤤🤤
+
+You are the most wonderful gift I have ever had in my life 💖 Thank God for bringing you into my life 🫣🫣 It's awesome. Every day, sharing my time with you makes me blush even more, darling. You are truly the most beautiful girl I have ever seen in my life 🤭🤭🤭🤭🍨
+
+Every day apart is one day closer to holding you in my arms. Until then, my love is with you every second.
+
+I love you forever,
+${Aneneves} ❤️`;
+const surpriseText="🎁 My gift to you:  wonderful Night with your favourite dinner, a movie together,  a promise of a big hug and 💋 kiss very soon! ❤️";
+
+document.getElementById("n").textContent=herName;
+let i=0;(function t(){if(i<letter.length){document.getElementById("letter").textContent+=letter[i++];setTimeout(t,45)}})();
+const days=Math.ceil((new Date(meetDate)-new Date())/864e5);
+document.getElementById("count").textContent=days>0?`${days} days until we are together 💕`:"We are together! 💕";
+function reveal(){const s=document.getElementById("surprise");s.style.display="block";s.textContent=surpriseText;
+for(let k=0;k<30;k++)flake("❤️")}
+function flake(c){const f=document.createElement("div");f.className="flake";f.textContent=c||"❄";
+f.style.left=Math.random()*100+"vw";f.style.fontSize=(10+Math.random()*18)+"px";
+f.style.animationDuration=(5+Math.random()*7)+"s";document.body.appendChild(f);
+if(c)setTimeout(()=>f.remove(),12000)}
+for(let k=0;k<40;k++)flake();
+</script></body></html>
